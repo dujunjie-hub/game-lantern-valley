@@ -41,3 +41,14 @@ This is the application source and test artifact, **not a submitted or accepted 
 
 ## License
 MIT.
+
+## Screenshots
+
+Actual Chromium screenshots of the app at 1280×800, with no network requests.
+
+| Arena | Replay |
+|---|---|
+| ![Arena](screenshots/01-arena.jpg) | ![Replay](screenshots/02-replay.jpg) |
+| ![Leaderboard](screenshots/03-leaderboard.jpg) | ![Comparison](screenshots/04-compare.jpg) |
+
+Browser smoke test is optional: install Playwright in your development environment (not needed to play) and run `node smoke.cjs`. If needed set `CHROMIUM_EXECUTABLE` to a compatible installed Chromium binary.
